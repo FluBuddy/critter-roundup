@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1795951046|13013317';
+const CACHE_VERSION = '1795951797|9977180';
 /** @type {string} */
 const CACHE_PREFIX = 'Critter Roundup-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
